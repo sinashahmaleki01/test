@@ -60,7 +60,7 @@ function App() {
       {
         BookData.map((book) => (
           
-          <Book name = {book.name} src = {book.src} price={book.price } />
+          <Book name = {book.name} src = {book.src} />
           
         ) )
 
@@ -71,7 +71,7 @@ function App() {
 }
 
 
-function Book({ name, src, price }) {
+function Book({ name, src }) {
 
 
   return (
@@ -79,7 +79,7 @@ function Book({ name, src, price }) {
 
       <h2> {name} </h2>
       <img src={src} />
-      <div>{price}</div>
+     
     </>
   )
 }
